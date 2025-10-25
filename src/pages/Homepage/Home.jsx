@@ -16,9 +16,22 @@ export const Home = () => {
                <h1 className='my-name'>{myName} <span className='text-primary'>P</span></h1><br />
 
                <h5 className='my-role text-secondary'>
+<<<<<<< HEAD
                <div className='my-career mb-1'>
                Full Stack Developer | Creative Web Designer | </div>
                <div className="my-career">
+=======
+
+               <div className='my-career mb-1 '>
+               Full Stack Developer |  Creative Web Designer |
+               </div>
+
+               <div className='my-career mb-1 '>
+               Aspiring AI/ML Developer | Data Enthusiast | 
+               </div>
+
+               <div className="my-career ">
+>>>>>>> c80d16d (Updated: add some features)
                Passionate Learner | Tech Explorer
                </div>
                 </h5><br />
