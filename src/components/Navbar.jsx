@@ -34,7 +34,7 @@ function Navbar() {
             <li><a href="#projects">Projects  </a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact    </a></li>
-            <i className="fa-regular fa-moon dark-mode-icon mb-3 ms-3 me-4"></i>
+            <i className="moon-icon fa-regular fa-moon dark-mode-icon mb-3 ms-3 me-4"></i>
           </ul>
         </nav>
 
@@ -63,7 +63,6 @@ function Navbar() {
             <li><a href="#projects">Projects</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
-            <i className="side-moon fa-regular fa-moon dark-mode-icon mb-3 ms-3 me-4"></i>
           </ul>
         </nav>
 

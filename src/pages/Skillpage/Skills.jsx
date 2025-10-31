@@ -9,8 +9,8 @@ import expressjs from '../../assets/Express.png'
 import python from '../../assets/python.png'
 import mySql from '../../assets/MySQL.png'
 import VSCode from '../../assets/VS Code.png'
-import GitHub from '../../assets/GitHub.png'
-import Figma from '../../assets/Figma.png'
+import Java from '../../assets/Java.png'
+import MongoDB from '../../assets/MongoDB.png'
 import './Skills.css'
 
 const Skills = () => {
@@ -33,12 +33,13 @@ const Skills = () => {
      <div className="tech-stack-2 " >
         <img src={nodejs} alt="nodejs"       title='Nodejs'    />
         <img src={expressjs} alt="expressjs" title='Expressjs'    />
+        <img src={Java} alt="mySql"         title='Java'   />
         <img src={python} alt="python"       title='Python'    />
         <img src={mySql} alt="mySql"         title='MySql'   />
-        <img src={Figma} alt="mySql"         title='Figma'   />
-        <img src={GitHub} alt="mySql"         title='GitHub'   />
+        <img src={MongoDB} alt="mySql"         title='MongoDB'   />
 
      </div>
+
 </section>
 <br /><br /><br />
 

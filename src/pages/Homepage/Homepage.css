@@ -9,6 +9,22 @@
      margin-left: -100px;
 }
 
+.resume-download-link{
+  text-decoration:none;
+}
+
+.download-btn:hover .resume-download-link{
+  color:white;
+}
+
+.get-btn{
+  width:150px;
+}
+
+.download-btn{
+ width:200px;
+}
+
 .my-career{
      margin-left: -18px;
      margin-top: 10px;
@@ -27,10 +43,11 @@
      width: 50px;
 }
 .social-icons:hover{
-     background-color: rgb(224, 239, 252);
+     background-color:white;
      cursor: pointer;
      transition:.4s;
      transform: translateY(-5px);
+     box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
 }
 .profile-img{
      margin-right: -80px;
@@ -182,6 +199,9 @@
           margin-top: 25px;
           margin-left: 25px;
           margin-bottom: 25px;
+     }
+     .my-career{
+     text-align:center;
      }
      .home-content{
           margin-left: 5px;

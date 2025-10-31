@@ -1,5 +1,8 @@
+
+
 import logo from './profile.jpeg'
 import './Homepage.css'
+import myResume from '../../../public/LOGESH_RESUME_1.pdf'
 
 
 
@@ -16,57 +19,56 @@ export const Home = () => {
                <h1 className='my-name'>{myName} <span className='text-primary'>P</span></h1><br />
 
                <h5 className='my-role text-secondary'>
-<<<<<<< HEAD
-               <div className='my-career mb-1'>
-               Full Stack Developer | Creative Web Designer | </div>
-               <div className="my-career">
-=======
 
                <div className='my-career mb-1 '>
-               Full Stack Developer |  Creative Web Designer |
+               Full Stack MERN Developer |  Creative Web Designer |
                </div>
 
                <div className='my-career mb-1 '>
-               Aspiring AI/ML Developer | Data Enthusiast | 
+               Aspiring AI/ML Developer | Java Developer |
                </div>
 
                <div className="my-career ">
->>>>>>> c80d16d (Updated: add some features)
                Passionate Learner | Tech Explorer
                </div>
                 </h5><br />
 
                 <div className="super-btns">
                 <button className='get-btn btn btn-primary p-2 text-center '>
-                    Hire Me 
+                    Hire Me
                     <i className="right-arrow text-center fa-solid fa-arrow-right"></i>
              </button>
 
-                <button 
+                <button
                 className='download-btn btn btn-outline-primary p-2 ms-4'>
-                    Download Resume 
+                  <a href={myResume} download="myResume"
+                  className="resume-download-link">
+                    Download Resume
                 <i className="ms-1 fa-regular fa-file"></i>
+                  </a>
                 </button>
                 <br /><br />
 
                 </div>
                 <div className="social-icons-group">
-                <a className='social-anchor-tag' 
+                <a className='social-anchor-tag'
+                target="_blank"
                    href="https://www.linkedin.com/in/logeshpandiyan25">
                 <i className="social-icons fa-brands fa-linkedin"></i>
                 </a>
 
-                <a className='social-anchor-tag' 
-                href="https://github.com/LogeshPandiyan">
+                <a className='social-anchor-tag'
+                href="https://github.com/LogeshPandiyan"
+                target="_blank">
                     <i className="social-icons fa-brands fa-github ms-4 "></i>
                </a>
 
-                <a className='social-anchor-tag' 
+                <a className='social-anchor-tag'
                    href="mailto:logeshlp25@gmail.com">
                   <i className="social-icons fa-solid fa-envelope ms-4"></i>
                </a>
 
-                <a className='social-anchor-tag' 
+                <a className='social-anchor-tag'
                    href="tel:7695870451">
                   <i className="social-icons fa-solid fa-phone ms-4"></i>
                </a>
@@ -77,13 +79,14 @@ export const Home = () => {
           {/* image content */}
 
           <div className="profile-img">
-               <img src={logo} 
-                    alt="My-Profile" 
-                    className='my-profile' 
-                    width={320} 
+               <img src={logo}
+                    alt="My-Profile"
+                    className='my-profile'
+                    width={320}
                     height={320} />
           </div>
      </div>
      </>
   )
 }
+

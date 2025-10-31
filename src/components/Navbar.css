@@ -44,10 +44,12 @@ body::selection{
 .nav-section ul {
   display: flex;
 }
+
 .nav-section ul li {
   list-style: none;
   margin-right: 20px;
 }
+
 .nav-section ul li a{
   text-decoration: none;
   font-size: 18px;
@@ -55,6 +57,9 @@ body::selection{
   color: #213547;
 }
 
+.moon-icon{
+  opacity:0;
+}
 
 .nav-section ul li:hover a{
   color: blue;

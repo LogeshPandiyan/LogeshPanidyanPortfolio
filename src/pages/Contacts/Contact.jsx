@@ -2,6 +2,8 @@ import './Contact.css'
 
 
 const Contact = () => {
+
+
   return (
     <>
     <div className="contact-container mt-5" >
@@ -15,20 +17,25 @@ const Contact = () => {
                <form action="/submit">
                <input type="text"
                       placeholder='Your name'
-                      className='text-input  border rounded-1 mb-2' /> <br />
+                      className='text-input  border rounded-1 mb-2'
+                      required/> <br />
 
                 <input type="email"
                       placeholder='Your email'
-                      className='text-input  border rounded-1 mb-2' /> <br />
+                      className='text-input  border rounded-1 mb-2'
+                       required/> <br />
 
                 <textarea name="" 
                             id=""
-                            placeholder='Your email'
-                             className='text-area border rounded-1 mb-2'
+                            placeholder='Type your query here...'
+                             className='text-input text-area border rounded-1 mb-2'
+                              required
                             ></textarea> <br />              
 
-               <button type='button'
-               className='send-btn btn btn-primary'>send message <span><i class="fa-regular fa-paper-plane"></i></span></button>       
+               <button type='button send-btn'
+               className='send-btn btn btn-primary'>send message <span>
+                   <i class="fa-regular fa-paper-plane send-icon"></i></span>
+                   </button>
                </form>
           </div>
 
@@ -45,7 +52,9 @@ const Contact = () => {
                   <a href="tel:7695870451"className='social-anchor ms-2'>7695870451</a><br />
 
                   <i class="contact-social-links fa-brands fa-whatsapp me-3"></i> WhatsApp
-                  <a href="tel:7695870451"className='social-anchor ms-2'>7695870451</a><br />
+                  <a href="https://wa.me/917695870451?text=Hello%20Logesh!%20I'm%20interested%20in%20discussing%20career%20opportunities%20with%20you.%20I%20came%20across%20your%20portfolio%20and%20would%20like%20to%20connect%20regarding%20job%20roles%20or%20collaboration.%20Thank%20you!"
+                  target="_blank"
+                  className='social-anchor ms-2'>7695870451</a><br />
 
                   <i class="contact-social-links fa-brands fa-linkedin-in me-3"></i>
                   <a href="https://linkedin.com/in/logeshpandiyan25"className='social-anchor ms-2'>linkedin.com/in/logeshpandiyan25</a>

@@ -14,7 +14,7 @@
      padding: 15px;
      border-radius: 8px;
      width: 400px;
-     height: 570px;
+     height: 600px;
      box-shadow: #0000000a 0px 3px 5px;
 }
 .pro:hover{
@@ -26,9 +26,13 @@
      display: flex;
      flex-wrap: wrap;
 }
+
 .Python{
-     background-color: lightyellow;
+     background-color: yellow;
      padding: 5px;
+}
+.tech-stack{
+border-radius:8px;
 }
 .NumPy{
      background-color: lightskyblue;

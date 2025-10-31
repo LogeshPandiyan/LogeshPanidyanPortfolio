@@ -11,6 +11,10 @@
      padding: 15px 10px;
 }
 
+.footer-social-links .arrow-up:hover{
+ color:blue;
+}
+
 .footer-section{
     margin-left: 20px;
 }
