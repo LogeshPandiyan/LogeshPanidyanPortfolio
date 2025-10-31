@@ -23,7 +23,7 @@
      padding: 10px;
 }
 
-input[type='text']:focus{
+.text-input:focus{
      border: 2px solid blue;
      transition: .5s;
 }
@@ -31,9 +31,18 @@ input[type='text']:focus{
      width: 540px;
 }
 
+.send-icon{
+ opacity:0;
+}
+
+.send-btn:hover .send-icon{
+ opacity:1;
+ transition:.3s;
+ transform:rotate(40deg);
+}
 .contact-social-links{
      font-size:25px;
-     background-color:#f1f6fa ;
+     background-color:white ;
      padding: 10px;
      border-radius: 50%;
      width: 45px;
@@ -41,10 +50,19 @@ input[type='text']:focus{
      
 }
 
+.fa-paper-plane{
+    opacity: 0;
+}
+.send-btn:hover .fa-paper-plane{
+        opacity: 1;
+        transition: .3s;
+        transform: rotate(40deg);
+}
+
 .contact-social-links:hover{
      cursor: pointer;
-     background-color: aliceblue;
-     box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+     background-color: white;
+     box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
 }
 
 .social-anchor{

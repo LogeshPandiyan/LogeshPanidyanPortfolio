@@ -7,7 +7,7 @@ export const About = () => {
   return (
      <>
           <h1 className="text-center mt-5">About me </h1>
-          <p className='text-para text-center text-secondary'>Know my journey in tech</p>
+          <p className='text-para text-center text-secondary'>Let's Know my journey in tech</p>
           <div className="about-container mb-5 mt-3 bg-primary">
 
          <div className="about-summary ">
@@ -30,8 +30,9 @@ export const About = () => {
              <li>Create responsive and mobile-friendly designs</li>
              <li>Develop full-stack applications (front-end + back-end)</li>
              <li>Work with databases and manage data effectively</li>
-             <li>Edit on PhotoShop,Picsart and Canva</li>
-             <li>React.js | Node.js | Express.js | MongoDB </li>
+             <li>Edit on PhotoShop, Picsart, Figma and  Canva</li>
+             <li>React.js | Bootstrap | Node.js | Express.js | MongoDB |Render </li>
+             <li>Java | Python | MySQL | Spring | MVC Pattern |Vercel </li>
           </ul>
          </div>
          <br /><br /><br /><br /><br /><br /><br /><br />

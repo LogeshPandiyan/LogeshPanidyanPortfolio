@@ -1,12 +1,31 @@
-# React + Vite
+# 💼 My Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **personal portfolio website** built with **React.js** and **Bootstrap**, showcasing my skills, projects, and contact information. Fully responsive and interactive for a smooth user experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## Expanding the ESLint configuration
+- **🏠 Home Section:** Introduction and personal branding  
+- **💻 About Me:** Overview of skills, experience, and background  
+- **🛠 Skills:** Interactive display of technical skills  
+- **📂 Projects:** Showcase of projects with descriptions and links  
+- **🎓 Education:** Academic details  
+- **📞 Contact:** Contact form and social links  
+- **🌙 Dark Mode Toggle:** Optional light/dark mode  
+- **📱 Fully Responsive:** Works on desktop, tablet, and mobile  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+
+- **React.js** – Frontend UI components  
+- **Bootstrap** – Responsive styling and layout  
+- **HTML5 & CSS3** – Markup and styles  
+- **JavaScript (ES6+)** – Interactive features  
+- **React Icons** – Icons for UI and social links  
+- **Framer Motion (optional)** – Animations for smooth transitions  
+
+---
+
+

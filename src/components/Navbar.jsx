@@ -40,8 +40,12 @@ const darkModeMsg =()=> {
             <li><a href="#projects">Projects  </a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact    </a></li>
+<<<<<<< HEAD
          <i className="fa-regular fa-moon dark-mode-icon mb-3 ms-3 me-4"
          onClick={darkModeMsg}></i>
+=======
+            {/* <i className="fa-regular fa-moon dark-mode-icon mb-3 ms-3 me-4"></i> */}
+>>>>>>> temp-fix
           </ul>
         </nav>
 
@@ -70,7 +74,10 @@ const darkModeMsg =()=> {
             <li><a href="#projects">Projects</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
+<<<<<<< HEAD
 {/*             <i className="side-moon fa-regular fa-moon dark-mode-icon mb-3 ms-3 me-4"></i> */}
+=======
+>>>>>>> temp-fix
           </ul>
         </nav>
 

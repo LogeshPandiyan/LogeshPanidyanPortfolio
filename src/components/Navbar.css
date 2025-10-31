@@ -39,7 +39,7 @@ body::selection{
 }
 .nav-section{
   display: flex;
-  margin-top: 34px;
+  margin-top: 12px;
 }
 .nav-section ul {
   display: flex;
@@ -55,10 +55,13 @@ body::selection{
   color: #213547;
 }
 
+<<<<<<< HEAD
 .download-resume-link{
   text-decoration:none;
 }
 
+=======
+>>>>>>> temp-fix
 
 .nav-section ul li:hover a{
   color: blue;

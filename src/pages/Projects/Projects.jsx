@@ -30,14 +30,14 @@ const Projects = () => {
              (happy, sad, angry) detected via webcam.</p>
 
           <h5  className='mt-4 mb-3'>Technologies Used</h5>  
-          <span className='Python ms-3'>Python</span>
-          <span className='NumPy ms-3'>NumPy</span>
-          <span className='Tensorflow ms-3'>Tensorflow</span>
-          <span className='CNN ms-3'>CNN</span> <br /><br />
-          <span className='HTML ms-3'>HTML</span>
-          <span className='CSS ms-3'>CSS</span>
-          <span className='JavaScript ms-3'>JavaScript</span>
-          <span className='APIs ms-3'>APIs</span>  
+          <span className='tech-stack Python ms-3'>Python</span>
+          <span className='tech-stack NumPy ms-3'>NumPy</span>
+          <span className='tech-stack Tensorflow ms-3'>Tensorflow</span>
+          <span className='tech-stack CNN ms-3'>CNN</span> <br /><br />
+          <span className='tech-stack HTML ms-3'>HTML</span>
+          <span className='tech-stack CSS ms-3'>CSS</span>
+          <span className='tech-stack JavaScript ms-3'>JavaScript</span>
+          <span className='tech-stack APIs ms-3'>APIs</span>
 
           <h5  className='mt-4'>Key Features</h5>
           <ul>
@@ -66,12 +66,12 @@ const Projects = () => {
 
  
           <h5 className='mt-4 mb-3'>Technologies Used</h5>  
-          <span className='Python ms-3'>React.js</span>
-          <span className='jest ms-3'>Jest</span>
-          <span className='NumPy ms-3'>Bootstrap</span><br /><br />
-          <span className='CNN ms-3'>Node.js</span>
-          <span className='HTML ms-3'>Express.js</span>
-          <span className='CSS ms-3'>MongoDB</span>
+          <span className='tech-stack Python ms-3'>React.js</span>
+          <span className='tech-stack jest ms-3'>Jest</span>
+          <span className='tech-stack NumPy ms-3'>Bootstrap</span><br /><br />
+          <span className='tech-stack CNN ms-3'>Node.js</span>
+          <span className='tech-stack HTML ms-3'>Express.js</span>
+          <span className='tech-stack CSS ms-3'>MongoDB</span>
 
           <h5 className='mt-4'>Key Features</h5>
           <ul>
@@ -98,6 +98,10 @@ const Projects = () => {
           <div className="cool-pro project-1">
                <p className='pro-title'>CRUD Operations
                <a href="https://user-crud-app-fawn.vercel.app/"
+<<<<<<< HEAD
+=======
+               target="_blank"
+>>>>>>> temp-fix
                className='ms-5'>Visit here</a>
                </p>
           </div>
@@ -105,6 +109,10 @@ const Projects = () => {
             <div className="cool-pro project-2">
                <p className='pro-title'>Dictionary App
                <a href="https://dictionary-website-henna.vercel.app/"
+<<<<<<< HEAD
+=======
+               target="_blank"
+>>>>>>> temp-fix
                className='ms-5'>Visit here</a>
                </p>
           </div>
@@ -112,18 +120,30 @@ const Projects = () => {
            <div className="cool-pro project-3">
                <p className='pro-title'>To-D-List App
                <a href="https://to-do-list-omega-two-76.vercel.app/"
+<<<<<<< HEAD
+=======
+               target="_blank"
+>>>>>>> temp-fix
                className='ms-5'>Visit here</a>
                </p>
           </div>
            <div className="cool-pro project-4">
                <p className='pro-title'>Digital Wall Clock
                <a href="https://logeshpandiyan.github.io/Clock/"
+<<<<<<< HEAD
+=======
+               target="_blank"
+>>>>>>> temp-fix
                className='ms-5'>Visit here</a>
                </p>
           </div>
            <div className="cool-pro project-4">
                <p className='pro-title'>Login Page
                <a href="https://login-page-ten-sage.vercel.app/"
+<<<<<<< HEAD
+=======
+               target="_blank"
+>>>>>>> temp-fix
                className='ms-5'>Visit here</a>
                </p>
           </div>

@@ -8,9 +8,14 @@ import nodejs from '../../assets/Node.js.png'
 import expressjs from '../../assets/Express.png'
 import python from '../../assets/python.png'
 import mySql from '../../assets/MySQL.png'
+<<<<<<< HEAD
 import VSCode from '../../assets/VS Code.png'
 import MongoDB from '../../assets/MongoDB.png'
 import Figma from '../../assets/Figma.png'
+=======
+import MongoDB from '../../assets/MongoDB.png'
+import Java from '../../assets/Java.png'
+>>>>>>> temp-fix
 import './Skills.css'
 
 const Skills = () => {
@@ -33,10 +38,15 @@ const Skills = () => {
      <div className="tech-stack-2 " >
         <img src={nodejs} alt="nodejs"       title='Nodejs'    />
         <img src={expressjs} alt="expressjs" title='Expressjs'    />
+        <img src={Java} alt="mySql"         title='Java'   />
         <img src={python} alt="python"       title='Python'    />
         <img src={mySql} alt="mySql"         title='MySql'   />
+<<<<<<< HEAD
         <img src={Figma} alt="mySql"         title='Figma'   />
         <img src={MongoDB} alt="mySql"         title='GitHub'   />
+=======
+        <img src={MongoDB} alt="mySql"         title='MongoDB'   />
+>>>>>>> temp-fix
 
      </div>
 </section>

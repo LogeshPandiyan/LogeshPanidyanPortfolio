@@ -9,6 +9,30 @@
      margin-left: -100px;
 }
 
+.resume-download-link{
+  text-decoration:none;
+}
+
+.download-btn:hover .resume-download-link{
+  color:white;
+}
+
+.get-btn{
+  width:150px;
+}
+
+.download-resume-link{
+     text-decoration:none;
+}
+
+.download-btn:hover .download-resume-link{
+     color: white;
+     
+}
+.download-btn{
+ width:200px;
+}
+
 .my-career{
      margin-left: -18px;
      margin-top: 10px;
@@ -27,18 +51,23 @@
      width: 50px;
 }
 .social-icons:hover{
-     background-color: rgb(224, 239, 252);
+     background-color:white;
      cursor: pointer;
      transition:.4s;
      transform: translateY(-5px);
+     box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
 }
 .profile-img{
      margin-right: -80px;
 }
+<<<<<<< HEAD
 .my-profile:hover{
      transform:scale(1.1);
      transition:.5s;
 }
+=======
+
+>>>>>>> temp-fix
 .my-profile{
      border: 2px solid gray;
      padding: 15px;
@@ -167,20 +196,30 @@
      }
  }
 
-@media screen and (min-width:320px) and (max-width:1023px) {
+@media screen and (min-width:425px) and (max-width:1023px) {
      .hi{
           text-align: center;
      }
 
 }
 
+<<<<<<< HEAD
 @media screen and (max-width:320px) {
+=======
+@media screen and (max-width:425px) {
+>>>>>>> temp-fix
      .home-container{
           display: flex;
           flex-direction: column-reverse;
           width: 85%;
           margin: 10px;
      }
+<<<<<<< HEAD
+=======
+     .hi{
+          text-align: center;
+     }
+>>>>>>> temp-fix
      .my-career{
           text-align:center;
      }
@@ -188,8 +227,11 @@
           width: 250px;
           height: 250px;
           margin-top: 25px;
-          margin-left: 25px;
+          margin-left: 35px;
           margin-bottom: 25px;
+     }
+     .my-career{
+     text-align:center;
      }
      .home-content{
           margin-left: 5px;

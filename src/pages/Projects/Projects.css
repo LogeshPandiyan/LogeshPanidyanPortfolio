@@ -5,6 +5,7 @@
 
 .project-section{
      display: flex;
+     justify-content: space-around;
 }
 .pro{
      border: 1px solid #DBDBDB;
@@ -14,7 +15,11 @@
      padding: 15px;
      border-radius: 8px;
      width: 400px;
+<<<<<<< HEAD
      height: 585px;
+=======
+     height: 590px;
+>>>>>>> temp-fix
      box-shadow: #0000000a 0px 3px 5px;
 }
 .pro:hover{

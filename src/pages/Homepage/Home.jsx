@@ -1,6 +1,10 @@
 import logo from './profile.jpeg'
 import './Homepage.css'
+<<<<<<< HEAD
 import myResume from '../../../public/LOGESH_RESUME_1.pdf'
+=======
+import LogeshResume from './LOGESH_RESUME_1.pdf'
+>>>>>>> temp-fix
 
 
 
@@ -19,11 +23,19 @@ export const Home = () => {
                <h5 className='my-role text-secondary'>
 
                <div className='my-career mb-1 '>
+<<<<<<< HEAD
                Front End Developer |  Full Stack Web Developer|
                </div>
 
                <div className='my-career mb-1 '>
                Aspiring AI/ML Developer | Software Developer |
+=======
+               Full Stack MERN Developer | Frontend Developer |
+               </div>
+
+               <div className='my-career mb-1 '>
+               Aspiring AI/ML Developer | Java Developer | 
+>>>>>>> temp-fix
                </div>
 
                <div className="my-career ">
@@ -33,13 +45,21 @@ export const Home = () => {
 
                 <div className="super-btns">
                 <button className='get-btn btn btn-primary p-2 text-center '>
+<<<<<<< HEAD
                   Hire Me
+=======
+                    Hire Me 
+>>>>>>> temp-fix
                     <i className="right-arrow text-center fa-solid fa-arrow-right"></i>
              </button>
 
                 <button 
                 className='download-btn btn btn-outline-primary p-2 ms-4'>
+<<<<<<< HEAD
                 <a href="{myResume}" download="myResume"
+=======
+                <a href={LogeshResume} download="LogeshResume"
+>>>>>>> temp-fix
                 className="download-resume-link">
                     Download Resume 
                 <i className="ms-1 fa-regular fa-file"></i>
@@ -50,16 +70,18 @@ export const Home = () => {
                 </div>
                 <div className="social-icons-group">
                 <a className='social-anchor-tag' 
-                   href="https://www.linkedin.com/in/logeshpandiyan25">
+                   href="https://www.linkedin.com/in/logeshpandiyan25"
+                   target='_blank'>
                 <i className="social-icons fa-brands fa-linkedin"></i>
                 </a>
 
                 <a className='social-anchor-tag' 
-                href="https://github.com/LogeshPandiyan">
+                href="https://github.com/LogeshPandiyan"
+                target='_blank'>
                     <i className="social-icons fa-brands fa-github ms-4 "></i>
                </a>
 
-                <a className='social-anchor-tag' 
+                <a className='social-anchor-tag'
                    href="mailto:logeshlp25@gmail.com">
                   <i className="social-icons fa-solid fa-envelope ms-4"></i>
                </a>
