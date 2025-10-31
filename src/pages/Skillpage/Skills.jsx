@@ -49,6 +49,7 @@ const Skills = () => {
 >>>>>>> temp-fix
 
      </div>
+     
 </section>
 <br /><br /><br />
 
