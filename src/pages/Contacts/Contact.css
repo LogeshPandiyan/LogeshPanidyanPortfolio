@@ -50,6 +50,15 @@
      
 }
 
+.fa-paper-plane{
+    opacity: 0;
+}
+.send-btn:hover .fa-paper-plane{
+        opacity: 1;
+        transition: .3s;
+        transform: rotate(40deg);
+}
+
 .contact-social-links:hover{
      cursor: pointer;
      background-color: white;

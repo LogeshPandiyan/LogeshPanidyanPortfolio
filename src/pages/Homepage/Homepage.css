@@ -21,6 +21,14 @@
   width:150px;
 }
 
+.download-resume-link{
+     text-decoration:none;
+}
+
+.download-btn:hover .download-resume-link{
+     color: white;
+     
+}
 .download-btn{
  width:200px;
 }
@@ -52,6 +60,7 @@
 .profile-img{
      margin-right: -80px;
 }
+
 .my-profile{
      border: 2px solid gray;
      padding: 15px;
@@ -71,6 +80,7 @@
 .social-icons-group .social-anchor-tag{
      color: black;
 }
+
 
 @media screen and (min-width:375px) and (max-width:768px) {
       .home-container{
@@ -123,7 +133,7 @@
           justify-content: space-around;
           margin-left: 20px;
      }
-     
+
 }
 
 @media screen and (min-width:425px) and (max-width:767px){
@@ -179,25 +189,31 @@
      }
  }
 
-@media screen and (min-width:320px) and (max-width:1023px) {
+@media screen and (min-width:425px) and (max-width:1023px) {
      .hi{
           text-align: center;
      }
-     
+
 }
 
-@media screen and (max-width:320px) {
+@media screen and (max-width:425px) {
      .home-container{
           display: flex;
           flex-direction: column-reverse;
           width: 85%;
           margin: 10px;
      }
+     .hi{
+          text-align: center;
+     }
+     .my-career{
+          text-align:center;
+     }
      .my-profile{
           width: 250px;
           height: 250px;
           margin-top: 25px;
-          margin-left: 25px;
+          margin-left: 35px;
           margin-bottom: 25px;
      }
      .my-career{
@@ -239,6 +255,6 @@
           justify-content: space-around;
           margin-left: 20px;
      }
-     
+
 }
 

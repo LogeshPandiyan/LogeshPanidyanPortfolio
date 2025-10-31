@@ -8,9 +8,8 @@ import nodejs from '../../assets/Node.js.png'
 import expressjs from '../../assets/Express.png'
 import python from '../../assets/python.png'
 import mySql from '../../assets/MySQL.png'
-import VSCode from '../../assets/VS Code.png'
-import Java from '../../assets/Java.png'
 import MongoDB from '../../assets/MongoDB.png'
+import Java from '../../assets/Java.png'
 import './Skills.css'
 
 const Skills = () => {
@@ -39,7 +38,6 @@ const Skills = () => {
         <img src={MongoDB} alt="mySql"         title='MongoDB'   />
 
      </div>
-
 </section>
 <br /><br /><br />
 
