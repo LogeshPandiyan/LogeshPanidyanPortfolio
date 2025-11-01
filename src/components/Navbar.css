@@ -58,7 +58,6 @@ body::selection{
   text-decoration:none;
 }
 
-
 .nav-section ul li:hover a{
   color: blue;
 }
