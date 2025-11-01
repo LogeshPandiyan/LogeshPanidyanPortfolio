@@ -24,8 +24,7 @@ body::selection{
   height: 80px;
   box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
   border-radius: 10px;
-  /* position: sticky;
-  top: 19px; */
+
 }
 
 
@@ -55,13 +54,10 @@ body::selection{
   color: #213547;
 }
 
-<<<<<<< HEAD
 .download-resume-link{
   text-decoration:none;
 }
 
-=======
->>>>>>> temp-fix
 
 .nav-section ul li:hover a{
   color: blue;
@@ -74,10 +70,9 @@ body::selection{
   color: blue;
 }
 
-/* Hamburger icon */
 .hamburger {
   display: none;
-  font-size: 24px;
+  font-size: 23px;
   cursor: pointer;
 }
 
@@ -115,7 +110,7 @@ body::selection{
   cursor: pointer;
 }
 
-/* Side Menu Items */
+
 .side-menu ul {
   list-style: none;
   margin-top: 20px;
@@ -157,7 +152,7 @@ body::selection{
   border-radius: 8px;
 } 
 
-/* Responsive Breakpoints */
+
 @media (max-width: 992px) {
   .container {
     width: 100%;
@@ -170,7 +165,7 @@ body::selection{
   }
 
   .nav-section {
-    display: none; /* Hide original horizontal nav on mobile/tablet */
+    display: none; 
   }
 }
 
@@ -191,6 +186,6 @@ body::selection{
     padding: 0 20px;
   }
   .head-name {
-    font-size: 18px;
+    font-size: 20px;
   }
 }

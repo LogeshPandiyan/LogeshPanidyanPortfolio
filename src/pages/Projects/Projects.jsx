@@ -4,153 +4,177 @@ import './Projects.css'
 
 const Projects = () => {
 
-     const pro = 'Projects ';
-     const pro1 ='Music Recommendation System By Facial Emotion';
-     const pro2 ='Online Educational Tutorial Platform';
+  const pro = 'Projects ';
+  const pro1 = 'Music Recommendation System By Facial Emotion';
+  const pro2 = 'Online Educational Tutorial Platform';
 
   return (
     <>
-    <div className="projects">
-    <main>
-     <h2 className='text-center'>
-          {pro} 
-     </h2>
-     <h6 className='text-center text-secondary'>
-          Project I've worked & have been working 🚀
-     </h6>
-    </main>
+      <div className="projects">
+        <main>
+          <h2 className="text-center">{pro}</h2>
+          <h6 className="text-center text-secondary">
+            Project I've worked & have been working 🚀
+          </h6>
+        </main>
 
-     <section className='project-section'>
+        <section className="project-section">
 
-     <div className="pro mt-4">
-          <h4 className='pro-title ms-3'><b>{pro1}</b> </h4>
+          {/* ===== Project 1 ===== */}
+          <div className="pro mt-4">
+            <h4 className="pro-title ms-3"><b>{pro1}</b></h4>
 
-          <p className='pro-description text-secondary mt-3'>
-            Developed a real-time music Automatically recommend songs based on the user’s facial expression 
-             (happy, sad, angry) detected via webcam.</p>
+            <p className="pro-description text-secondary mt-3">
+              Developed a real-time music Automatically recommend songs based on the user’s facial expression 
+              (happy, sad, angry) detected via webcam.
+            </p>
 
-          <h5  className='mt-4 mb-3'>Technologies Used</h5>  
-          <span className='tech-stack Python ms-3'>Python</span>
-          <span className='tech-stack NumPy ms-3'>NumPy</span>
-          <span className='tech-stack Tensorflow ms-3'>Tensorflow</span>
-          <span className='tech-stack CNN ms-3'>CNN</span> <br /><br />
-          <span className='tech-stack HTML ms-3'>HTML</span>
-          <span className='tech-stack CSS ms-3'>CSS</span>
-          <span className='tech-stack JavaScript ms-3'>JavaScript</span>
-          <span className='tech-stack APIs ms-3'>APIs</span>
+            <h5 className="mt-4 mb-3">Technologies Used</h5>
+            <span className="tech-stack Python ms-3">Python</span>
+            <span className="tech-stack NumPy ms-3">NumPy</span>
+            <span className="tech-stack Tensorflow ms-3">Tensorflow</span>
+            <span className="tech-stack CNN ms-3">CNN</span> <br /><br />
+            <span className="tech-stack HTML ms-3">HTML</span>
+            <span className="tech-stack CSS ms-3">CSS</span>
+            <span className="tech-stack JavaScript ms-3">JavaScript</span>
+            <span className="tech-stack APIs ms-3">APIs</span>
 
-          <h5  className='mt-4'>Key Features</h5>
-          <ul>
-               <li className='text-secondary'>Implemented facial emotion recognition using CNN and TensorFlow</li>
-               <li className='text-secondary'>Developed a real-time system that captures emotions via webcam</li>
-               <li className='text-secondary'>Integrated music API to fetch playlists based on detected emotions</li>
-          </ul>
+            <h5 className="mt-4">Key Features</h5>
+            <ul>
+              <li className="text-secondary">Implemented facial emotion recognition using CNN and TensorFlow</li>
+              <li className="text-secondary">Developed a real-time system that captures emotions via webcam</li>
+              <li className="text-secondary">Integrated music API to fetch playlists based on detected emotions</li>
+            </ul>
 
-          <button type='button'
-          className='btn btn-primary project-link-btn'>
-               <NavLink to="https://github.com/LogeshPandiyan"
-               className={'text-white'}>View project
-               </NavLink>
-          </button>
-     </div>
-{/*  */}
-
-
- 
-        <div className="pro mt-4">
-          <h4 className='pro-title ms-3'><b>{pro2}</b></h4>
-
-          <p className='pro-description text-secondary mt-3'>
-           Project have been working a MERN stack web platform where users can learn coding tutorials, practice examples,
-             and run code snippets.</p>
-
- 
-          <h5 className='mt-4 mb-3'>Technologies Used</h5>  
-          <span className='tech-stack Python ms-3'>React.js</span>
-          <span className='tech-stack jest ms-3'>Jest</span>
-          <span className='tech-stack NumPy ms-3'>Bootstrap</span><br /><br />
-          <span className='tech-stack CNN ms-3'>Node.js</span>
-          <span className='tech-stack HTML ms-3'>Express.js</span>
-          <span className='tech-stack CSS ms-3'>MongoDB</span>
-
-          <h5 className='mt-4'>Key Features</h5>
-          <ul>
-               <li className='text-secondary'>User Authentication & Profiles</li>
-               <li className='text-secondary'>Discussion Forum / Q&A Section</li>
-               <li className='text-secondary'>Encourage users to learn more</li>
-               <li className='text-secondary'>Add/update new content dynamically</li>
-               <li className='text-secondary'>Better user experience with theme</li>
-               <li className='text-secondary'>Run HTML, CSS, JS in-browser</li>
-          </ul>
-
-          <button type='button'
-          className='btn btn-primary project-link-btn'>
-               <NavLink to="https://github.com/LogeshPandiyan"
-               className={'text-white'}>View project</NavLink>
-          </button>
-     </div>
-     
-     
-        <div className="pro mt-4">
-        <h4 className='text-center mb-3'>
-          Some Cool Projects</h4>
-
-          <div className="cool-pro project-1">
-               <p className='pro-title'>CRUD Operations
-               <a href="https://user-crud-app-fawn.vercel.app/"
-<<<<<<< HEAD
-=======
-               target="_blank"
->>>>>>> temp-fix
-               className='ms-5'>Visit here</a>
-               </p>
+            <button type="button" className="btn btn-primary project-link-btn">
+              <NavLink
+                to="https://github.com/LogeshPandiyan"
+                className="text-white"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View project
+              </NavLink>
+            </button>
           </div>
+
+          {/* ===== Project 2 ===== */}
+          <div className="pro mt-4">
+            <h4 className="pro-title ms-3"><b>{pro2}</b></h4>
+
+            <p className="pro-description text-secondary mt-3">
+              Project have been working a MERN stack web platform where users can learn coding tutorials, practice examples,
+              and run code snippets.
+            </p>
+
+            <h5 className="mt-4 mb-3">Technologies Used</h5>
+            <span className="tech-stack Python ms-3">React.js</span>
+            <span className="tech-stack jest ms-3">Jest</span>
+            <span className="tech-stack NumPy ms-3">Bootstrap</span><br /><br />
+            <span className="tech-stack CNN ms-3">Node.js</span>
+            <span className="tech-stack HTML ms-3">Express.js</span>
+            <span className="tech-stack CSS ms-3">MongoDB</span>
+
+            <h5 className="mt-4">Key Features</h5>
+            <ul>
+              <li className="text-secondary">User Authentication & Profiles</li>
+              <li className="text-secondary">Discussion Forum / Q&A Section</li>
+              <li className="text-secondary">Encourage users to learn more</li>
+              <li className="text-secondary">Add/update new content dynamically</li>
+              <li className="text-secondary">Better user experience with theme</li>
+              <li className="text-secondary">Run HTML, CSS, JS in-browser</li>
+            </ul>
+
+            <button type="button" className="btn btn-primary project-link-btn">
+              <NavLink
+                to="https://github.com/LogeshPandiyan"
+                className="text-white"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View project
+              </NavLink>
+            </button>
+          </div>
+
+          {/* ===== Cool Projects Section ===== */}
+          <div className="pro mt-4">
+            <h4 className="text-center mb-3">Some Cool Projects</h4>
+
+            <div className="cool-pro project-1">
+              <p className="pro-title">
+                CRUD Operations
+                <a
+                  href="https://user-crud-app-fawn.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="ms-5"
+                >
+                  Visit here
+                </a>
+              </p>
+            </div>
 
             <div className="cool-pro project-2">
-               <p className='pro-title'>Dictionary App
-               <a href="https://dictionary-website-henna.vercel.app/"
-<<<<<<< HEAD
-=======
-               target="_blank"
->>>>>>> temp-fix
-               className='ms-5'>Visit here</a>
-               </p>
+              <p className="pro-title">
+                Dictionary App
+                <a
+                  href="https://dictionary-website-henna.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="ms-5"
+                >
+                  Visit here
+                </a>
+              </p>
+            </div>
+
+            <div className="cool-pro project-3">
+              <p className="pro-title">
+                To-Do List App
+                <a
+                  href="https://to-do-list-omega-two-76.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="ms-5"
+                >
+                  Visit here
+                </a>
+              </p>
+            </div>
+
+            <div className="cool-pro project-4">
+              <p className="pro-title">
+                Digital Wall Clock
+                <a
+                  href="https://logeshpandiyan.github.io/Clock/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="ms-5"
+                >
+                  Visit here
+                </a>
+              </p>
+            </div>
+
+            <div className="cool-pro project-5">
+              <p className="pro-title">
+                Login Page
+                <a
+                  href="https://login-page-ten-sage.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="ms-5"
+                >
+                  Visit here
+                </a>
+              </p>
+            </div>
           </div>
 
-           <div className="cool-pro project-3">
-               <p className='pro-title'>To-D-List App
-               <a href="https://to-do-list-omega-two-76.vercel.app/"
-<<<<<<< HEAD
-=======
-               target="_blank"
->>>>>>> temp-fix
-               className='ms-5'>Visit here</a>
-               </p>
-          </div>
-           <div className="cool-pro project-4">
-               <p className='pro-title'>Digital Wall Clock
-               <a href="https://logeshpandiyan.github.io/Clock/"
-<<<<<<< HEAD
-=======
-               target="_blank"
->>>>>>> temp-fix
-               className='ms-5'>Visit here</a>
-               </p>
-          </div>
-           <div className="cool-pro project-4">
-               <p className='pro-title'>Login Page
-               <a href="https://login-page-ten-sage.vercel.app/"
-<<<<<<< HEAD
-=======
-               target="_blank"
->>>>>>> temp-fix
-               className='ms-5'>Visit here</a>
-               </p>
-          </div>
-     </div>
-
-     </section>
-    </div><br />
+        </section>
+      </div>
+      <br />
     </>
   )
 }

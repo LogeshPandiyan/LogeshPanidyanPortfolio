@@ -16,12 +16,7 @@ const Footer = () => {
        <a href="#" >
         <i class="fa-solid fa-arrow-up ms-5 text-white me-5"
         title="Go to Top"></i>
-
-       <a href="#" >
-        <i class="fa-solid fa-arrow-up ms-5 text-white me-5"
-        title='Go To Top'></i>
-      </a>
-
+        </a>
     </div>
     </div>
 

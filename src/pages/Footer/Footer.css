@@ -10,13 +10,11 @@
      margin-right: 20px;
      padding: 15px 10px;
 }
-<<<<<<< HEAD
-=======
 
 .footer-social-links .arrow-up:hover{
  color:blue;
 }
->>>>>>> temp-fix
+
 
 .footer-section{
     margin-left: 20px;
@@ -31,7 +29,22 @@
         padding: 15px 0;
         gap: 10px;
         text-align: center;
+        height: 80px;
     }
+}
+
+@media (min-width:1024px) and (max-width: 1280px) {
+    .footer-social-link {
+        display: flex;
+        flex-direction: row;
+        justify-content:space-between;
+        align-items: center;
+    }
+
+    .footer-section {
+        font-size: 1rem;
+    }
+    
 }
 
 /* For mobile phones */
@@ -45,6 +58,15 @@
     .footer-section {
         font-size: 0.9rem;
     }
+}
+
+@media screen and (min-width:768px) {
+    .footer-social-link{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
 }
 
 /* For very small mobile screens */

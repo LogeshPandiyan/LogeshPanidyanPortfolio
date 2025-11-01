@@ -60,14 +60,7 @@
 .profile-img{
      margin-right: -80px;
 }
-<<<<<<< HEAD
-.my-profile:hover{
-     transform:scale(1.1);
-     transition:.5s;
-}
-=======
 
->>>>>>> temp-fix
 .my-profile{
      border: 2px solid gray;
      padding: 15px;
@@ -88,187 +81,207 @@
      color: black;
 }
 
+/* Extra Small Devices (Phones, <576px) */
+@media (max-width: 575.98px) {
+  .home-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    margin: 80px 20px;
+    text-align: center;
+  }
 
-@media screen and (min-width:375px) and (max-width:768px) {
-      .home-container{
-          display: flex;
-          flex-direction: column-reverse;
-          width: 85%;
-          margin: 10px;
-     }
-     .my-profile{
-          width: 250px;
-          height: 250px;
-          margin-top: 25px;
-          margin-left: 50px;
-          margin-bottom: 25px;
-     }
-     .home-content{
-          margin-left: 5px;
-     }
-     .home-content .my-name{
-          text-align: center;
-          font-size: 35px;
-          margin-left: 30px;
-     }
-     .my-name .text-primary{
-          color: blue;
-     }
-     .home-content .my-role{
-          font-size: 17px;
-          margin-left: 70px;
-          word-spacing: 3px;
-          line-height: 30px;
-     }
-     .home-content .super-btns{
-          display: flex;
-          flex-direction: column;
-     }
-     .super-btns .get-btn {
-          width: 90%;
-          height: 40px;
-          margin-left: 26px;
-          margin-bottom: 20px;
-     }
-     .super-btns .download-btn{
-          width: 90%;
-          margin-left: 28px;
-          height: 40px;
-     }
-     .home-content .social-icons-group{
-          display: flex;
-          justify-content: space-around;
-          margin-left: 20px;
-     }
+  .home-content {
+    margin-left: 0;
+  }
 
+  .home-content h1 {
+    font-size: 32px;
+  }
+
+  .my-career {
+    margin-left: 0;
+    font-size: 15px;
+  }
+
+  .super-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .get-btn,
+  .download-btn {
+    width: 80%;
+  }
+
+  .download-btn{
+     margin-right: 22px;
+     margin-top: 8px;
+  }
+
+  .profile-img {
+     margin: auto 0;
+     margin-top: -40px;
+     margin-bottom: 20px;
+
+  }
+
+  .my-profile {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+  }
+
+  .social-icons {
+    width: 50px;
+    height: 45px;
+    padding: 10px;
+    font-size: 22px;
+  }
 }
 
-@media screen and (min-width:425px) and (max-width:767px){
-      .my-profile{
-          width: 250px;
-          height: 250px;
-          margin-top: 25px;
-          margin-left: 70px;
-          margin-bottom: 25px;
-     }
-      .home-content .my-role{
-          font-size: 17px;
-          text-align: left;
-          word-spacing: 3px;
-          line-height: 30px;
-          margin-left: 70px;
-     }
-     .super-btns{
-          margin-left: 20px;
-     }
-     .get-btn .download-btn{
-          width: 90%;
-     }
+/* Small Devices (Portrait tablets, 576px - 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .home-container {
+    flex-direction: column;
+    align-items: center;
+    margin: 100px 40px;
+    text-align: center;
+  }
+
+  .home-content {
+    margin-left: 0;
+  }
+
+  .home-content h1 {
+    font-size: 38px;
+  }
+
+  .my-career {
+    margin-left: 0;
+    font-size: 15px;
+  }
+
+  .super-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .get-btn,
+  .download-btn {
+    width: 70%;
+  }
+
+  .profile-img {
+    margin-top: 40px;
+  }
+
+  .my-profile {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+  }
 }
 
 
- @media screen and (min-width:768px) and (max-width:1023px) {
-      .my-profile{
-          width: 250px;
-          height: 250px;
-          margin-top: 25px;
-          margin-left: 250px;
-          margin-bottom: 25px;
-     }
-         .home-content .my-name{
-          text-align: center;
-          font-size: 35px;
-          margin-left: 70px;
-     }
-          .home-content .my-role{
-          font-size: 17px;
-          word-spacing: 3px;
-          line-height: 30px;
-          text-align: center;
-     }
-     .super-btns{
-          margin-left: 70px;
-     }
-     .home-content .social-icons-group{
-          display: flex;
-          justify-content: space-around;
-          margin-left:45px;
-     }
- }
+/* Medium Devices (Landscape tablets, 768px - 991.98px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+   .home-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    margin: 80px 20px;
+    text-align: center;
+  }
 
-@media screen and (min-width:425px) and (max-width:1023px) {
-     .hi{
-          text-align: center;
-     }
+  .home-content {
+    margin-left: 0;
+  }
 
+  .home-content h1 {
+    font-size: 32px;
+  }
+
+  .my-career {
+    margin-left: 0;
+    font-size: 20px;
+  }
+
+  .super-btns {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .get-btn,
+  .download-btn {
+    width: 80%;
+    height: 40px;
+    padding: 30px;
+  }
+  .get-btn{
+     margin-right: -15px;
+     margin-top: 5px;
+  }
+
+  .download-btn{
+     margin-left: -3px;
+     margin-top: 8px;
+  }
+
+  .profile-img {
+     margin: auto 0;
+     margin-top: -40px;
+     margin-bottom: 20px;
+
+  }
+
+  .my-profile {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+  }
+
+  .social-icons {
+    width: 60px;
+    height: 58px;
+    padding: 12px;
+    font-size: 28px;
+    margin-right: 20px;
+  }
 }
 
-<<<<<<< HEAD
-@media screen and (max-width:320px) {
-=======
-@media screen and (max-width:425px) {
->>>>>>> temp-fix
-     .home-container{
-          display: flex;
-          flex-direction: column-reverse;
-          width: 85%;
-          margin: 10px;
-     }
-<<<<<<< HEAD
-=======
-     .hi{
-          text-align: center;
-     }
->>>>>>> temp-fix
-     .my-career{
-          text-align:center;
-     }
-     .my-profile{
-          width: 250px;
-          height: 250px;
-          margin-top: 25px;
-          margin-left: 35px;
-          margin-bottom: 25px;
-     }
-     .my-career{
-     text-align:center;
-     }
-     .home-content{
-          margin-left: 5px;
-     }
-     .home-content .my-name{
-          text-align: center;
-          font-size: 35px;
-          margin-left: 30px;
-     }
-     .my-name .text-primary{
-          color: blue;
-     }
-     .home-content .my-role{
-          font-size: 17px;
-          margin-left: 26px;
-          word-spacing: 3px;
-          line-height: 30px;
-     }
-     .home-content .super-btns{
-          display: flex;
-          flex-direction: column;
-     }
-     .super-btns .get-btn {
-          width: 90%;
-          height: 40px;
-          margin-left: 23px;
-          margin-bottom: 20px;
-     }
-     .super-btns .download-btn{
-          width: 90%;
-          height: 40px;
-     }
-     .home-content .social-icons-group{
-          display: flex;
-          justify-content: space-around;
-          margin-left: 20px;
-     }
+/* Large Devices (Laptops, 992px - 1199.98px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .home-container {
+    margin: 120px 80px;
+  }
 
+  .home-content h1 {
+    font-size: 50px;
+  }
+
+  .my-profile {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+  }
 }
 
+/* Extra Large Devices (Desktops, ≥1200px) */
+@media (min-width: 1200px) {
+  .home-container {
+    margin: 150px 100px;
+  }
+
+  .my-profile {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+  }
+}
